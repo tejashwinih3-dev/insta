@@ -1,4 +1,4 @@
-package pom.jsp;
+package com.jsp;
 
 /**
  * Hello world!

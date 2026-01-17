@@ -1,4 +1,4 @@
-package pom.jsp;
+package com.jsp;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
